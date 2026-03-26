@@ -1,0 +1,347 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Sen:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css">
+    <title>MovieStream</title>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="navbar-container">
+            <div class="logo-container">
+                <h1 class="logo">MovieStream</h1>
+            </div>
+            <div class="menu-container">
+                <ul class="menu-list">
+                    <li class="menu-list-item active"><a href="Mainpage(Shaheer).html">Home</a></li>
+                    <li class="menu-list-item"><a href="#Favorite">Favourite</a></li>
+                    <li class="menu-list-item"><a href="#Movie">Movies</a></li>
+                    <li class="menu-list-item"><a href="#Series">TV Series</a></li>
+                    <li class="menu-list-item"><a href="#Documentary">Documentary</a></li>
+
+                </ul>
+            </div>
+            <div class="profile-container">
+                <img class="profile-picture" src="pictures/Profile.jpg" alt="">
+                <div class="profile-text-container" onclick="toggleDropdown()">
+                    <span class="profile-text">
+                     <button id = "profile">
+                        Profile
+                        <i class="fas fa-caret-down"></i>
+                     </button>
+                    </span>
+                </div>
+                <div class="toggle">
+                    <i class="fas fa-moon toggle-icon"></i>
+                    <i class="fas fa-sun toggle-icon"></i>
+                    <div class="toggle-ball"></div>
+                </div>
+                <ul class="dropdown-menu" id="dropdown-menu">
+                    <li><a class="dropdown-item" href="Mainpage(Osinachi).html"><img src="pictures/blue face.jpg" alt="Profile 1">OSINACHI</a></li>
+                    <li><a class="dropdown-item" href="Mainpage(Precious).html"><img src="pictures/purple face.jpg" alt="Profile 2">PRECIOUS</a></li>
+                    <li><a class="dropdown-item" href="Mainpage(Joshua).html"><img src="pictures/green face.jpg" alt="Profile 3">JOSHUA</a></li>
+                    <li><a class="dropdown-item" href="Mainpage(Shaheer).html"><img src="pictures/yellow face.jpg" alt="Profile 4">SHAHEER</a></li>
+                    <li><a class="dropdown-item" href="Mainpage(Abdurrehman).html"><img src="pictures/red face.jpg" alt="Profile 5">ABDURRAHMAN</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="Homepage.html">Log out</a></li>
+                </ul>
+            </div>            
+        </div>
+    </div>
+    <div class="container">
+        <div class="content-container">
+            <div class="featured-content"
+                style="background: linear-gradient(to bottom, rgba(0,0,0,0), #151515), url('pictures/f-1.jpg');">
+                <img class="featured-title" src="pictures/f-t-1.png" alt="">
+                <p class="featured-desc">Django, an African slave, is freed by a German bounty hunter and becomes his apprentice. 
+                    Together, they attempt to rescue his wife, who has been enslaved by a charming but cruel plantation owner.</p>
+                <button class="featured-button" onclick="playTrailer('Moviestrailer/Django.mp4')">WATCH</button>
+
+            <!-- Favourite -->
+            </div>
+            <div class="movie-list-container">
+                <div id = "Favorite">
+                    <h1 class="movie-list-title">Favourites</h1>
+                </div>
+                <div class="movie-list-wrapper">
+                    <div id="video-container">
+                        <video id="trailer-video" width="320" height="240" controls>
+                            <source id="trailer-source" src="" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Favourite(Shaheer)/Avengers.jpg" alt="">
+                            <span class="movie-list-item-title">Avengers</span>
+                            <p class="movie-list-item-desc">S.H.I.E.L.D. leader Nick Fury is compelled to launch the Avengers programme 
+                                when Loki poses a threat to planet Earth. </p>
+                                <button class="movie-list-item-button" onclick="playTrailer('FTS/Avengers.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Favourite(Shaheer)/Hobbit.jpg" alt="">
+                            <span class="movie-list-item-title">Hobbit</span>
+                            <p class="movie-list-item-desc">The Hobbit is a series of three fantasy adventure films
+                                 directed by Peter Jackson.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('FTS/Hobbit.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Favourite(Shaheer)/Rampage.jpg" alt="">
+                            <span class="movie-list-item-title">Rampage</span>
+                            <p class="movie-list-item-desc">A primatologist teams up with a genetic engineer to stop a gigantic group of animals, 
+                                including an albino gorilla whom he befriended</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('FTS/Rampage.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Favourite(Shaheer)/Spiderman.jpg" alt="">
+                            <span class="movie-list-item-title">Spiderman</span>
+                            <p class="movie-list-item-desc">Spider-Man is a superhero in American comic books published 
+                                by Marvel Comics.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('FTS/Spiderman.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Favourite(Shaheer)/NYSM.jpg" alt="">
+                            <span class="movie-list-item-title">NowYouSeeMe</span>
+                            <p class="movie-list-item-desc">The Horsemen, a group of four street magicians, 
+                                rob a huge sum of money that belongs to insurance magnate Arthur Tressler.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('FTS/NYSM.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Favourite(Shaheer)/BulletTrain.jpg" alt="">
+                            <span class="movie-list-item-title">BulletTrain</span>
+                            <p class="movie-list-item-desc">Ladybug, a professional assassin, is assigned to retrieve a 
+                                briefcase from a bullet train.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('FTS/BulletTrain.mp4')">Watch</button>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </div>
+            </div>
+
+        <!-- Movies -->
+            <div class="movie-list-container">
+                <div id = "Movie">
+                    <h1 class="movie-list-title">Movie</h1>
+                </div>
+                <div class="movie-list-wrapper">
+                    <div id="video-container">
+                        <video id="trailer-video" width="320" height="240" controls>
+                            <source id="trailer-source" src="" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Aladdin.jpg" alt="">
+                            <span class="movie-list-item-title">Aladdin</span>
+                            <p class="movie-list-item-desc">Aladdin, a kind thief, woos Jasmine, the princess of Agrabah, with the help of Genie.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/Aladdin.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Avatar.jpg" alt="">
+                            <span class="movie-list-item-title">Avatar</span>
+                            <p class="movie-list-item-desc">Jake, a paraplegic marine, replaces his brother on the Na'vi-inhabited Pandora for a corporate mission.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/Avatar.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Batman.jpg" alt="">
+                            <span class="movie-list-item-title">Batman</span>
+                            <p class="movie-list-item-desc">Batman is called to intervene when the mayor of Gotham City is murdered.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/THE BATMAN Trailer.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Dora.jpg" alt="">
+                            <span class="movie-list-item-title">Dora</span>
+                            <p class="movie-list-item-desc">The series is about a seven-year-old girl named Dora,
+                                 who goes on adventures with her friend, a five-year-old monkey named Boots.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/Dora.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/GOG.jpg" alt="">
+                            <span class="movie-list-item-title">Guardians of Galaxy</span>
+                            <p class="movie-list-item-desc">Brash space adventurer Peter Quill finds himself the quarry of 
+                                relentless bounty hunters after he steals an orb coveted by Ronan, a powerful villain.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/GOG.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Inception.jpg" alt="">
+                            <span class="movie-list-item-title">Inception</span>
+                            <p class="movie-list-item-desc"> He is wanted for his alleged role in his wife's murder and his only chance at redemption is 
+                                to perform a nearly impossible task.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/Inception.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Ironman.jpg" alt="">
+                            <span class="movie-list-item-title">Ironman</span>
+                            <p class="movie-list-item-desc">When Tony Stark, an industrialist, is captured, he constructs a 
+                                high-tech armoured suit to escape.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/Ironman.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Movies/Jungle Criuse.jpg" alt="">
+                            <span class="movie-list-item-title">Jungle Cruise</span>
+                            <p class="movie-list-item-desc">Dr Lily Houghton, a researcher, and her brother team up with Frank, 
+                                a skipper, to locate a mystical tree in the Amazon. </p>
+                            <button class="movie-list-item-button" onclick="playTrailer('Moviestrailer/Jungle Criuse.mp4')">Watch</button>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </div>
+            </div>
+
+
+            <div class="featured-content"
+                style="background: linear-gradient(to bottom, rgba(0,0,0,0), #151515), url('pictures/f-2.jpg');">
+                <img class="featured-title" src="pictures/f-t-2.png" alt="">
+                <p class="featured-desc">When two children go missing in a small German town, its sinful past is exposed along with
+                     the double lives and fractured relationships that exist among four families as they search for the kids.</p>
+                <button class="featured-button" onclick="playTrailer('SeriesTrailer/Dark.mp4')">WATCH</button>
+                <div id="video-container">
+                    <video id="trailer-video" width="320" height="240" controls>
+                        <source id="trailer-source" src="" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <!-- TV Series  -->
+            <div class="movie-list-container">
+                <div id = "Series">
+                    <h1 class="movie-list-title">Tv Series</h1>
+                </div>
+                <div class="movie-list-wrapper">
+                    <div id="video-container">
+                        <video id="trailer-video" width="320" height="240" controls>
+                            <source id="trailer-source" src="" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/BlackMiror.jpg" alt="">
+                            <span class="movie-list-item-title">BlackMiror</span>
+                            <p class="movie-list-item-desc">An anthology series exploring a twisted, high-tech multiverse where humanity's 
+                                greatest innovations.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/Blackmirror.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/GOT.jpg" alt="">
+                            <span class="movie-list-item-title">GOT</span>
+                            <p class="movie-list-item-desc">Nine noble families fight for control over the lands of Westeros.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/GOT.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/Lucifer.jpg" alt="">
+                            <span class="movie-list-item-title">Lucifer</span>
+                            <p class="movie-list-item-desc">Lucifer Morningstar has decided he's had enough of being the dutiful servant.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/Lucifer.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/Lupin.jpg" alt="">
+                            <span class="movie-list-item-title">Lupin</span>
+                            <p class="movie-list-item-desc">Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/Lupin.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/PB.jpg" alt="">
+                            <span class="movie-list-item-title">Peaky Blinders</span>
+                            <p class="movie-list-item-desc">A gangster family epic set in 1900s England, centering on a gang who sew razor blades in the peaks of their caps.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/PeakyBlinders.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/The boys.jpg" alt="">
+                            <span class="movie-list-item-title">The Boys</span>
+                            <p class="movie-list-item-desc">Created by Eric Kripke. With Karl Urban, Jack Quaid, Antony Starr, Erin Moriarty.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/TheBoys.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Tv Series/TWD.jpg" alt="">
+                            <span class="movie-list-item-title">The Walking Dead</span>
+                            <p class="movie-list-item-desc">It masterfully explores themes of loss, hope, and the fragile line between humanity and savagery.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('SeriesTrailer/TWD.mp4')">Watch</button>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </div>
+            </div>
+
+            <!-- Documentary  -->
+            <div class="movie-list-container">
+                <div id = "Documentary"></div>
+                <h1 class="movie-list-title">Documentary</h1>
+                <div class="movie-list-wrapper">
+                    <div id="video-container">
+                        <video id="trailer-video" width="320" height="240" controls>
+                            <source id="trailer-source" src="" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="movie-list">
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/BIS.jpg" alt="">
+                            <span class="movie-list-item-title">Blindspotting</span>
+                            <p class="movie-list-item-desc">While on probation, a man begins to re-evaluate his relationship with his volatile best friend.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/Blindspotting.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/Cargo.jpg" alt="">
+                            <span class="movie-list-item-title">Cargo</span>
+                            <p class="movie-list-item-desc">In Australia, Andy and his wife Kay are fleeing from a zombie epidemic with their baby daughter Rosie in a boat.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/Cargo.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/CO.jpg" alt="">
+                            <span class="movie-list-item-title">Carry-on</span>
+                            <p class="movie-list-item-desc">A mysterious traveler blackmails a young TSA agent into letting a dangerous package slip through security.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/Carryon.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/D1.jpg" alt="">
+                            <span class="movie-list-item-title">Jeff Goldblum</span>
+                            <p class="movie-list-item-desc">Documentary series in which Goldblum pulls back the curtain on a seemingly familiar.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/Jeff.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/Receiver.jpg" alt="">
+                            <span class="movie-list-item-title">Receiver</span>
+                            <p class="movie-list-item-desc">Follows five of the NFL's top wide receivers in the spotlight.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/Receiver.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/SP.jpg" alt="">
+                            <span class="movie-list-item-title">Shadowplay</span>
+                            <p class="movie-list-item-desc">When a private eye takes a case to find a missing university student.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/Shadowplay.mp4')">Watch</button>
+                        </div>
+                        <div class="movie-list-item">
+                            <img class="movie-list-item-img" src="Documentary/TG.jpg" alt="">
+                            <span class="movie-list-item-title">The Guilty</span>
+                            <p class="movie-list-item-desc">A demoted police officer assigned to a call dispatch desk is conflicted when he receives an emergency phone call from a kidnapped woman.</p>
+                            <button class="movie-list-item-button" onclick="playTrailer('DocumentaryTrailer/TheGuilty.mp4')">Watch</button>
+                        </div>
+                    </div>
+                    <i class="fas fa-chevron-right arrow"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-links">
+            <a href="Mainpage(Shaheer).html">HomePage</a>
+            <a href="Term Of Use.html">Term Of Use</a>
+            <a href="ContactUs.html">Contact Us</a>
+            <a href="Paymentplan.html">Payment Plan</a>
+            <a href="Signup.html">Create an Account</a>
+          </div>
+          <p class="footer-note">© 2024 MovieStream, Inc.</p>
+        </div>
+    </footer>
+      
+    <script src="app.js"></script>
+</body>
+
+</html>

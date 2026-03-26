@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Stream</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background-image: url("pictures/bgg\ image.jpg");
+    }
+
+    /* Navbar */
+   /* General styles for the navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #000000;
+    color: white;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    width: 100%; /* Make the navbar stretch full width */
+}
+
+.logo {
+    font-size: 30px;
+    color: #4dbf00;
+    text-decoration: none;
+}
+
+/* Spacer */
+.spacer {
+    flex-grow: 1; 
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px; 
+}
+
+.btn {
+    text-decoration: none;
+    padding: 8px 15px;
+    background-color: #020000;
+    color: white;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+    .buttons {
+        flex-wrap: wrap;
+    }
+    .btn {
+        font-size: 0.9em;
+        padding: 5px 10px;
+    }
+}
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .hero .cta {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .hero .cta a {
+      text-decoration: none;
+      padding: 15px 30px;
+      background-color: green;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    .hero .cta a:hover {
+      background-color: green;
+    }
+
+    /* Movie Section */
+    .movie-section {
+      padding: 50px 40px;
+      background-color: #111;
+    }
+
+    .movie-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .movie-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .movie-card {
+      background-color: #222;
+      border-radius: 8px;
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .movie-card img {
+      width: 100%;
+      height: auto;
+    }
+
+    .movie-card h3 {
+      margin: 15px 0;
+      font-size: 1.2rem;
+    }
+
+    .movie-card p {
+      font-size: 0.9rem;
+      color: #bbb;
+      padding: 0 10px 15px;
+    }
+
+    /* Footer */
+  .footer {
+    background-color: #141414;
+    color: #757575;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-links a {
+    color: #757575;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-links a:hover {
+    color: #fff;
+  }
+  
+  .footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-social a img {
+    width: 24px;
+    height: 24px;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+  }
+  
+  .footer-social a:hover img {
+    filter: grayscale(0%);
+  }
+  
+  .footer-note {
+    font-size: 13px;
+    color: #757575;
+  }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="navbar-container">
+        <a href="#" class="logo">MovieStream</a>
+        <div class="spacer"></div> <!-- Empty spacer to push the buttons to the right -->
+        <div class="profile-container">
+            <div class="buttons">
+                <a href="Signup.html" class="btn">Sign Up</a>
+                <a href="Login.html" class="btn">Login</a>
+            </div>
+        </div>
+    </div>
+</div>
+  
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Unlimited Movies, TV Shows, and More</h1>
+      <p>Watch anywhere. Cancel anytime. Ready to watch? Sign up or log in to get started.</p>
+      <div class="cta">
+        <a href="Signup.html">Get Started</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Movie Section -->
+  <div class="movie-section">
+    <h2>Popular Movies</h2>
+    <div class="movie-grid">
+      <div class="movie-card">
+        <img src="pictures/Action.jpg" alt="Action Movie">
+        <h3>Action Movie</h3>
+        <p>An exhilarating action-packed adventure.</p>
+      </div>
+      <div class="movie-card">
+        <img src="pictures/Comedy.jpg" alt="Comedy Movie">
+        <h3>Comedy Movie</h3>
+        <p>Laugh out loud with this hilarious comedy.</p>
+      </div>
+      <div class="movie-card">
+        <img src="pictures/Drama.jpg" alt="Drama Movie">
+        <h3>Drama Movie</h3>
+        <p>A touching story that will move your heart.</p>
+      </div>
+      <div class="movie-card">
+        <img src="pictures/Thriller.jpg" alt="Thriller Movie">
+        <h3>Thriller Movie</h3>
+        <p>Get ready for an intense, thrilling experience.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="Homepage.html">HomePage</a>
+        <a href="Term Of Use.html">Term Of Use</a>
+        <a href="ContactUs.html">Contact Us</a>
+        <a href="Paymentplan.html">Payment Plan</a>
+        <a href="Signup.html">Create an Account</a>
+      </div>
+      <p class="footer-note">© 2024 MovieStream, Inc.</p>
+    </div>
+</footer>
+
+</body>
+</html>

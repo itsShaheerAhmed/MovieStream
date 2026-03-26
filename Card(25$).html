@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit/Debit Card Form</title>
+  <style>
+    /* General Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 20px;
+      width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .card-icons img {
+      height: 30px;
+      margin-right: 8px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    input:focus {
+      border-color: red;
+      outline: none;
+    }
+
+    .input-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .input-row div {
+      width: 48%;
+    }
+
+    .price-section {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .price-section a {
+      color: red;
+      text-decoration: none;
+    }
+
+    .terms {
+      font-size: 12px;
+      margin-bottom: 10px;
+      color: #555;
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      width: 100%;
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: green;
+    }
+
+    a{
+     text-decoration: none;
+     color: #fff;
+     font-size: 18px;
+  }
+  </style>
+</head>
+<body>
+    
+  <div class="form-container">
+    <p style="font-size: 9px;">STEP 3 OF 3</p>
+    <h2>Set up your credit or debit card</h2>
+
+    <!-- Card Logos -->
+    <div class="card-icons">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png" alt="Visa">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/MasterCard_Logo.svg" alt="Mastercard">
+    </div>
+
+    <!-- Form -->
+    <form id="paymentForm">
+      <!-- Card Number -->
+      <input 
+        type="text" 
+        maxlength="16" 
+        placeholder="Card number" 
+        required
+      >
+
+      <!-- Expiration Date & CVV -->
+      <div class="input-row">
+        <div>
+          <input 
+            type="text" 
+            id="expiryDate" 
+            placeholder="Expiration date" 
+            maxlength="5" 
+            required
+          >
+        </div>
+        <div>
+          <input 
+            type="text" 
+            id="cvv" 
+            placeholder="CVV" 
+            maxlength="4" 
+            required
+          >
+        </div>
+      </div>
+
+      <!-- Name On Card -->
+      <input 
+        type="text" 
+        id="CardName" 
+        placeholder="Name on card" 
+        required
+      >
+
+      <!-- Pricing Section -->
+      <div class="price-section">
+        <strong>25$/month</strong>
+      </div>
+      <p style="font-size: 13px;">By checking the checkbox below, you agree to our terms of use and privacy statement</p>
+      <div class="checkbox-row" style="display: flex; align-items: center; justify-content: center; gap: 30px;">
+        <div id="content" align="center";>
+        <input type="checkbox" id="agreement" required></div>
+        <label for="agreement">I agree.</label>
+      </div>
+
+      <button type="submit"><a href="otp code.html">Proceed to verify OTP</a></button>
+    </form>
+  </div>
+
+  <script>
+    // Validation and Input Formatting
+    const form = document.getElementById("paymentForm");
+
+    // Submit Event
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const CardNumber = document.querySelector('input[type="text"][maxlength="16"]').value;
+      const ExpiryDate = document.getElementById("expiryDate").value;
+      const CVV = document.getElementById("cvv").value;
+      const CardName = document.getElementById("CardName").value;
+      const agreement = document.getElementById("agreement").checked;
+
+      // Check all fields
+      if (CardNumber && ExpiryDate && CVV && CardName && agreement) {
+        // Redirect to final part after successful validation
+        window.location.href = "FINAL PART 1.html";
+      } else {
+        alert("Please fill in all the fields and agree to the terms.");
+      }
+    });
+  </script>
+</body>
+</html>

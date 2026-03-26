@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OTP Verification</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f9f9f9;
+      font-family: Arial, sans-serif;
+    }
+    .otp-container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 300px;
+    }
+    h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+      text-align: center;
+    }
+    button {
+      width: 100%;
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: darkred;
+    }
+    .message {
+      margin-top: 15px;
+      font-size: 14px;
+      color: green;
+    }
+    .start-membership-button {
+      display: none;
+      width: 100%;
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none; /* Remove underline from link */
+      text-align: center;
+    }
+    .start-membership-button:hover {
+      background-color: darkgreen;
+    }
+  </style>
+</head>
+<body>
+  <div class="otp-container">
+    <h2>An OTP code was sent to your email</h2>
+    <form id="otpForm">
+      <input type="text" id="otpInput" placeholder="Enter OTP" maxlength="6" required>
+      <button type="submit">Verify OTP</button>
+    </form>
+    <div id="message" class="message"></div>
+    <!-- Link is now styled like a button -->
+    <a id="startMembershipButton" class="start-membership-button" href="Login.html">Start Membership</a>
+  </div>
+
+  <script>
+    document.getElementById('otpForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const enteredOTP = document.getElementById('otpInput').value;
+      const correctOTP = '123456'; // This should be securely generated and sent to the user
+
+      if (enteredOTP === correctOTP) {
+        document.getElementById('message').textContent = 'OTP Verified!';
+        // Show the "Start Membership" link
+        document.getElementById('startMembershipButton').style.display = 'block';
+      } else {
+        document.getElementById('message').textContent = 'Invalid OTP. Please try again.';
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+

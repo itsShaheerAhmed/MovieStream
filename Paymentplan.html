@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    /* Plan Container */
+    .plans-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Plan Card */
+    .plan-card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+      padding: 20px;
+      width: 280px;
+      text-align: center;
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .plan-card:hover {
+      transform: scale(1.05);
+    }
+
+    /* Plan Header */
+    .plan-header {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #fff;
+      padding: 10px 0;
+      border-radius: 6px 6px 0 0;
+    }
+
+    .basic .plan-header {
+      background: #007bff;
+    }
+
+    .standard .plan-header {
+      background: linear-gradient(to right, #6f42c1, #7b68ee);
+    }
+
+    .premium .plan-header {
+      background: linear-gradient(to right, #dc3545, #ff4757);
+      position: relative;
+    }
+
+    .premium .most-popular {
+      position: absolute;
+      top: -15px;
+      right: -10px;
+      background: #ff0000;
+      color: #fff;
+      font-size: 0.8rem;
+      padding: 5px 8px;
+      border-radius: 3px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Plan Content */
+    .plan-content {
+      margin-top: 10px;
+    }
+
+    .plan-price {
+      font-size: 1.5rem;
+      color: #333;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .plan-detail {
+      font-size: 0.9rem;
+      color: #555;
+      margin: 5px 0;
+    }
+
+    .plan-footer {
+      margin-top: 20px;
+    }
+
+    .plan-footer button {
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    .plan-footer button:hover {
+      background-color: #0056b3;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .plans-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Choose the plan that's right for you</h1>
+  <div class="plans-container">
+    <!-- Basic Plan -->
+    <div class="plan-card basic">
+      <div class="plan-header">Basic</div>
+      <div class="plan-content">
+        <p class="plan-price"> $10/month</p>
+        <p class="plan-detail">Video and sound quality: Good</p>
+        <p class="plan-detail">Resolution: 720p (HD)</p>
+        <p class="plan-detail">Supported devices: TV, computer, mobile phone, tablet</p>
+        <p class="plan-detail">Devices at the same time: 1</p>
+        <p class="plan-detail">Download devices: 1</p>
+      </div>
+      <div class="plan-footer">
+        <a href="Card(10$).html">
+        <button>Select Plan</button>
+      </a>
+      </div>
+    </div>
+
+    <!-- Standard Plan -->
+    <div class="plan-card standard">
+      <div class="plan-header">Standard</div>
+      <div class="plan-content">
+        <p class="plan-price">$15/month</p>
+        <p class="plan-detail">Video and sound quality: Great</p>
+        <p class="plan-detail">Resolution: 1080p (Full HD)</p>
+        <p class="plan-detail">Supported devices: TV, computer, mobile phone, tablet</p>
+        <p class="plan-detail">Devices at the same time: 2</p>
+        <p class="plan-detail">Download devices: 2</p>
+      </div>
+      <div class="plan-footer">
+        <a href="Card(15$).html">
+            <button>Select Plan</button>
+        </a>
+      </div>
+    </div>
+
+    <!-- Premium Plan -->
+    <div class="plan-card premium">
+      <div class="plan-header">Premium</div>
+      <div class="most-popular">Most Popular</div>
+      <div class="plan-content">
+        <p class="plan-price">$25/month</p>
+        <p class="plan-detail">Video and sound quality: Best</p>
+        <p class="plan-detail">Resolution: 4K (Ultra HD) + HDR</p>
+        <p class="plan-detail">Spatial audio: Included</p>
+        <p class="plan-detail">Supported devices: TV, computer, mobile phone, tablet</p>
+        <p class="plan-detail">Devices at the same time: 4</p>
+        <p class="plan-detail">Download devices: 4</p>
+      </div>
+      <div class="plan-footer">
+        <a href="Card(25$).html">
+            <button>Select Plan</button>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  
+  <script>
+    // Add JavaScript interactivity if needed
+    const buttons = document.querySelectorAll('.plan-footer button');
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        alert('Plan selected: ' + button.parentElement.parentElement.querySelector('.plan-header').innerText);
+      });
+    });
+  </script>
+</body>
+</html>
+
